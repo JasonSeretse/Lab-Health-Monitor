@@ -1,5 +1,4 @@
-# BAC Lab Monitor
-**Botswana School of Business Sciences — ICT Department**
+# Lab Health Monitor
 Real-time health monitoring for computer labs and projectors.
 
 ---
@@ -104,5 +103,4 @@ Install `wfastcgi` and configure IIS to serve the Flask app, or use a reverse pr
 ---
 
 ## Author
-Jason Lungisani Seretse — BAC ICT Department Work Placement, 2025/2026
-Student ID: Bida23-141 | Mentor: Tshepho Kgopana
+Jason Lungisani Seretse
